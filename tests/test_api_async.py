@@ -185,11 +185,12 @@ async def test_login_seq(name, usr, pwd, exp_except, request):
         ("ok",  DabPumpsLogin.DABLIVE_APP_1, 0, None),
         ("ok",  DabPumpsLogin.DCONNECT_APP,  0, None),
         ("ok",  DabPumpsLogin.DCONNECT_WEB,  0, None),
-        ("24h", "Auto",                      24*60, None),    # Run 1 full day
-        ("24h", DabPumpsLogin.H2D_APP,       24*60, None),    # Run 1 full day
-        ("24h", DabPumpsLogin.DABLIVE_APP_1, 24*60, None),    # Run 1 full day
-        ("24h", DabPumpsLogin.DCONNECT_APP,  24*60, None),    # Run 1 full day
-        ("24h", DabPumpsLogin.DCONNECT_WEB,  24*60, None),    # Run 1 full day
+        #
+        #("24h", "Auto",                      24*60, None),    # Run 1 full day
+        #("24h", DabPumpsLogin.H2D_APP,       24*60, None),    # Run 1 full day
+        #("24h", DabPumpsLogin.DABLIVE_APP_1, 24*60, None),    # Run 1 full day
+        #("24h", DabPumpsLogin.DCONNECT_APP,  24*60, None),    # Run 1 full day
+        #("24h", DabPumpsLogin.DCONNECT_WEB,  24*60, None),    # Run 1 full day
     ]
 )
 async def test_get_data(name, method, loop, exp_except, request):

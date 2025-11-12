@@ -23,7 +23,7 @@ from urllib.parse import urlparse, parse_qs
 from yarl import URL
 
 
-from .dabpumps_const import (
+from .const import (
     DABSSO_API_URL,
     DCONNECT_API_URL,
     DCONNECT_API_DOMAIN,
@@ -47,11 +47,11 @@ from .dabpumps_const import (
     STATUS_UPDATE_HOLD,
 )
 
-from .dabpumps_client import (
+from .client_async import (
     DabPumpsClient_Httpx,
     DabPumpsClient_Aiohttp,
 )
-from .dabpumps_data import (
+from .data import (
     DabPumpsUserRole,
     DabPumpsParamType,
     DabPumpsInstall,

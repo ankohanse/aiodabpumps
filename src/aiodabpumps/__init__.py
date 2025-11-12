@@ -1,11 +1,11 @@
-from .dabpumps_api import (
+from .api_async import (
     DabPumpsApi, 
     DabPumpsApiConnectError, 
     DabPumpsApiAuthError, 
     DabPumpsApiDataError, 
     DabPumpsApiError, 
 )
-from .dabpumps_data import (
+from .data import (
     DabPumpsUserRole,
     DabPumpsParamType,
     DabPumpsInstall,
@@ -19,10 +19,10 @@ from .dabpumps_data import (
 )
 
 # for unit tests
-from  .dabpumps_client import (
+from  .client_async import (
     DabPumpsClient_Httpx, 
     DabPumpsClient_Aiohttp,
 )
-from .dabpumps_api import (
+from .api_async import (
     DabPumpsLogin,
 )
