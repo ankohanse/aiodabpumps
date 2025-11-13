@@ -4,6 +4,15 @@
 
 # aiodabpumps
 
+**This library is depricated and no longer maintained.**
+
+Please switch to using the
+[`pydabpumps`](https://github.com/ankohanse/pydabpumps) library, which has exactly the same functionality but supports both
+async and sync function calls.
+
+Some minor class and function renaming is required when making this switch.
+
+---
 Python library for retrieving sensor information from DAB Pumps devices.
 This component connects to the remote DAB Pumps servers and automatically determines which installations and devices are available there.
 
